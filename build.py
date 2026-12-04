@@ -331,6 +331,10 @@ def main():
     except json.JSONDecodeError:
         tec = {}
     tec["links"] = [l for l in tec.get("links", []) if len(l) == 2 and l[1]]   # empty url = hidden
+    try:
+        studio_info = json.loads(s.get("studio") or "{}")
+    except json.JSONDecodeError:
+        studio_info = {}
     site_imgs = imgs_for("site", 0)
     portraits = [i for i in site_imgs if i["role"] == "portrait"]     # first one is shown in b&w, the others in colour
     # home mosaic: featured projects (2 = shown first, 1 = in the rotation pool), two b&w + two colour tiles
@@ -356,7 +360,7 @@ def main():
         loc = english if lang == "en" else localize(english, lang)
         L = loc["projects"]
         alt_lang = "it" if lang == "en" else "en"
-        ctx = dict(base=base, hero=hero, hero_bg=hero_bg, albums=albums, artists=artists, artist_links=artist_links, tec=tec,
+        ctx = dict(base=base, hero=hero, hero_bg=hero_bg, albums=albums, artists=artists, artist_links=artist_links, tec=tec, studio=studio_info,
                    portrait=(loc["portraits"] or [None])[0], year=date.today().year, bio=md(loc["site"].get("bio", "")),
                    tiles=[dict(t, url=pre + t["url"]) for t in tiles],
                    pool_json=json.dumps({k: [dict(t, url=pre + t["url"]) for t in v] for k, v in pool.items()}),

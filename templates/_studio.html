@@ -1,0 +1,21 @@
+{% if studio %}
+<section class="section studio" id="studio">
+  <div class="section-head"><h2>{{ _("Studio") }}</h2><span class="count">{{ _("by appointment") }}</span></div>
+  <div class="studio-grid">
+    <p class="lead">{{ _("My studio is a room at Flashback Habitat in Torino: fine art prints from the projects on the walls, the photobooks on the table, the work in progress pinned up. Visits are by appointment — write to me and we will find a time.") }}</p>
+    <div class="studio-card">
+      <address>
+        <strong>{{ studio.name }}</strong><br>
+        {{ studio.building }}, {{ _("Room") }} {{ studio.room }}<br>
+        {{ studio.street }}<br>
+        {{ studio.postcode_city }}
+      </address>
+      <p class="studio-note">{{ _("Visits by appointment only.") }}</p>
+      <div class="book-actions">
+        {% if site.email %}<a class="btn" href="mailto:{{ site.email }}?subject={{ _('Studio visit')|urlencode }}">{{ _("Book a visit") }}</a>{% endif %}
+        {% if studio.maps %}<a class="btn ghost" href="{{ studio.maps }}" rel="noopener">{{ _("Map") }} ↗</a>{% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}

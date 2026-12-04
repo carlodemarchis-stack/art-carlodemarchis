@@ -128,6 +128,12 @@ p a{text-decoration:underline;text-underline-offset:3px}
 .plinks{display:flex;flex-wrap:wrap;gap:10px;margin:36px 0 8px}
 .btn{display:inline-block;background:#000;color:#fff;font-weight:600;padding:11px 18px;border-radius:999px;font-size:15px;line-height:1.2}
 .btn:hover{background:#333}
+.studio-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(24px,5vw,72px);align-items:start}
+.studio-grid .lead{margin:0}
+.studio-card{border:1px solid var(--ink);padding:24px 26px}
+.studio-card address{font-style:normal;font-size:18px;line-height:1.45}
+.studio-note{color:var(--mute);margin:12px 0 20px;font-size:15px}
+@media (max-width:760px){.studio-grid{grid-template-columns:1fr}}
 .btn.ghost{background:transparent;color:#000;border:1px solid #000}
 .btn.ghost:hover{background:var(--soft)}
 .gallery{columns:3;column-gap:14px;margin-top:clamp(36px,5vw,64px)}

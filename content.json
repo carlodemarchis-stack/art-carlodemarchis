@@ -5,7 +5,7 @@
   "artist_name": "Carlo De Marchis",
   "city": "Torino, Italia",
   "bio": "As a photographer's son, I have been raised and educated with black & white film-based photography.\n\nWith a background in tech and photography I am now creating impact projects using AI-generated photography: black and white realistic photos that I use for storytelling and social provocation work.\n\nI am also extremely fascinated by photography as that moment in time in a fluid sequence of images — a frame, but also a physical space.\n\nThe use of AI-generated photography is, in this case, just a creative tool, like any other.\n\nMy latest fascination is colour — a small betrayal of black and white that began when I started designing the covers of the albums I release. A square, a title, a mood to hold in one image: the covers taught me to think in colour, and the colour is now finding its way back into the projects.",
-  "email": "",
+  "email": "carlodemarchis@gmail.com",
   "instagram": "",
   "medium": "",
   "linkedin": "",
@@ -17,7 +17,8 @@
   "prints_note": "Available as museum-quality fine art paper prints, editions of 10, in different sizes, on request.",
   "umami_website_id": "d852682d-adac-44fb-9287-fe3a17efad2f",
   "umami_src": "https://m.aguywithascarf.com/k.js",
-  "source_root": "/Users/carlodemarchis/Documents/_cdm/_carlo/Art"
+  "source_root": "/Users/carlodemarchis/Documents/_cdm/_carlo/Art",
+  "studio": "{\"name\": \"Flashback Habitat\", \"building\": \"Palazzina A\", \"room\": \"21A\", \"street\": \"Corso Giovanni Lanza 75\", \"postcode_city\": \"10131 Torino\", \"maps\": \"https://www.google.com/maps/search/?api=1&query=Flashback+Habitat+Corso+Giovanni+Lanza+75+Torino\"}"
  },
  "projects": [
   {
