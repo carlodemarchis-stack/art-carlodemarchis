@@ -11,7 +11,7 @@
   "linkedin": "",
   "domain": "art.carlodemarchis.it",
   "base_url": "https://art.carlodemarchis.it",
-  "artist_links": "{\"Abe Murakami\": \"https://open.spotify.com/artist/5NsYv53VqU718jyyO7B7BU\", \"100 Operai Elettrici\": \"https://open.spotify.com/artist/2QKvbQHEtwEwZH0EBdQuFw\", \"An Ignorant Soul\": \"https://open.spotify.com/artist/5fyj93BucsjIP0EwkNnPQx\", \"Nuru Odu Awiro\": \"https://open.spotify.com/artist/4BGnnk5ZkVo5bua7zlQ9zf\", \"The Night I Swam\": \"https://open.spotify.com/artist/0yPou4GMWm2wV1uhInSVeg\"}",
+  "artist_links": "{\"Abe Murakami\": \"https://open.spotify.com/artist/5NsYv53VqU718jyyO7B7BU\", \"100 Operai Elettrici\": \"https://open.spotify.com/artist/2QKvbQHEtwEwZH0EBdQuFw\", \"An Ignorant Soul\": \"https://open.spotify.com/artist/5fyj93BucsjIP0EwkNnPQx\", \"Nuru Odu Awiro\": \"https://open.spotify.com/artist/4BGnnk5ZkVo5bua7zlQ9zf\", \"The Night I Swam\": \"https://open.spotify.com/artist/0yPou4GMWm2wV1uhInSVeg\", \"Officina Vesuvio\": \"https://open.spotify.com/artist/6XuiudUwI1tfRere7NecYu\"}",
   "spotify_playlist": "https://open.spotify.com/embed/playlist/0JvsB4OSWRpiviG1GedBW7?utm_source=generator",
   "tec_promo": "{\"title\": \"Torino e Cultura\", \"blurb\": \"Il mio altro progetto: video, interviste e riflessioni su Torino, la sua cultura e chi la fa.\", \"links\": [[\"Instagram\", \"https://www.instagram.com/torinoecultura/\"], [\"YouTube\", \"https://www.youtube.com/@TorinoeCultura\"], [\"Spotify\", \"\"], [\"Substack\", \"https://torinoecultura.substack.com\"]]}",
   "prints_note": "Available as museum-quality fine art paper prints, editions of 10, in different sizes, on request.",
@@ -870,6 +870,20 @@
    "sort_order": 230,
    "created_at": "2026-10-28 06:09:11",
    "updated_at": "2026-10-28 06:09:11"
+  },
+  {
+   "id": 24,
+   "slug": "officina-vesuvio-officina-vesuvio",
+   "artist": "Officina Vesuvio",
+   "title": "Officina Vesuvio",
+   "year": "2026",
+   "kind": "single",
+   "status": "released",
+   "listen_url": "https://open.spotify.com/album/5f1XwhRf5KiIFXorS7vXm4",
+   "description": "",
+   "sort_order": 240,
+   "created_at": "2026-12-04 09:21:13",
+   "updated_at": "2026-12-04 09:21:13"
   }
  ],
  "images": [
@@ -1423,6 +1437,15 @@
    "sort_order": 0
   },
   {
+   "id": 253,
+   "owner_type": "album",
+   "owner_id": 24,
+   "path": "/Users/carlodemarchis/Documents/_cdm/_carlo/FACTORY63/Claude Code/carlodemarchis-site/sources/albums/officina-vesuvio-officina-vesuvio.jpg",
+   "role": "cover",
+   "caption": "",
+   "sort_order": 0
+  },
+  {
    "id": 15,
    "owner_type": "project",
    "owner_id": 2,
@@ -1706,7 +1729,7 @@
    "owner_type": "site",
    "owner_id": 0,
    "path": "/Users/carlodemarchis/Documents/_cdm/_carlo/FACTORY63/Claude Code/carlodemarchis-site/sources/site/portrait-colour.heic",
-   "role": "portrait",
+   "role": "off",
    "caption": "",
    "sort_order": 1
   },
